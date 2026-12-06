@@ -1,5 +1,6 @@
 {
   "enabledCssSnippets": [
     "Image-Align"
-  ]
+  ],
+  "showRibbon": true
 }

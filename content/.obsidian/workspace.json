@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "16dfc11566e66d73",
+        "id": "2e81a21bf31d8002",
         "type": "tabs",
         "children": [
           {
-            "id": "e1ad0760f48b9691",
+            "id": "4130a0cbfb097baa",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "programming/gans.md",
+                "file": "programming/cuda-executable-ioctl.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "gans"
+              "title": "cuda-executable-ioctl"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -78,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 265.5
+    "width": 406.50390243530273
   },
   "right": {
     "id": "00f29f946f71d93e",
@@ -94,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "programming/apple-computing-terminology.md",
+                "file": "programming/cuda-executable-ioctl.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +106,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for apple-computing-terminology"
+              "title": "Backlinks"
             }
           },
           {
@@ -160,6 +162,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -168,31 +171,47 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "e1ad0760f48b9691",
+  "active": "4130a0cbfb097baa",
   "lastOpenFiles": [
-    "programming/images/Pasted image 20250526110340.png",
-    "programming/images/Pasted image 20250526110456.png",
-    "programming/gans.md",
-    "Pasted.md",
-    "programming/ioc-di.md",
+    "Untitled 1.base",
+    "programming/cuda-executable-ioctl.md",
+    "programming/images/Pasted image 20261205095241.png",
+    "programming/mbarrier-cuda.md",
+    "programming/images/Pasted image 20261102083106.png",
+    "programming/convert-sentence-transformers-executorch-android.md",
+    "programming/convert-facenet-executorch.md",
+    "programming/apple-computing-stack.md",
+    "programming/rce-with-buffer-overflow.md",
+    "programming/threads-processes-kernel.md",
     "programming/memory_mapped_files.md",
     "programming/language-modelling.md",
-    "index.md",
-    "programming/rtos-linux.md",
-    "programming/objectbox-llamaindex.md",
     "programming/bare-metal-programming.md",
     "programming/cpp-smart-pointers.md",
-    "programming/model2vec-rs.md",
-    "programming/pr-review-agent-langgraph.md",
-    "programming/_bias-variance-stats.md",
     "programming/_arena-allocation.md",
-    "programming/_distributed-inference-llama.cpp-android.md",
-    "programming/cuda-getting-started.md",
-    "programming/android-sample-clip-cpp.md",
-    "programming/apple-computing-stack.md",
-    "Pasted image 20250412191508.png",
-    "Pasted image 20250412191203.png",
-    "meta/projects.md",
-    "Untitled.md"
+    "programming/_bias-variance-stats.md",
+    "programming/gzip-text-classifier-rpipico.md",
+    "programming/ethernet-frames-for-wifi.md",
+    "programming/esp32-c3-setup-macos.md",
+    "programming/memory-tagging-armv8.md",
+    "index.md",
+    "Untitled.base",
+    "programming/sample.txt",
+    "programming/cuda_executable_ioctl.md",
+    "programming/rtos-linux.md",
+    "programming/esp32-c3-rust-macos.md",
+    "programming/androidx-webgpu.md",
+    "programming/volatile-keyword.md",
+    "programming/images/volatile-keyword/Pasted image 20260809065748.png",
+    "programming/images/volatile-keyword",
+    "programming/images/Pasted image 20260809065645.png",
+    "programming/images/gzip-text-classifier-rpipico/Pasted image 20260627113345.png",
+    "programming/images/gzip-text-classifier-rpipico/Pasted image 20260627113115.png",
+    "programming/images/gzip-text-classifier-rpipico/Pasted image 20260627120030.png",
+    "programming/images/gzip-text-classifier-rpipico",
+    "programming/images/Pasted image 20250907201938.png",
+    "programming/images/Pasted image 20260627113328.png",
+    "programming/images/Pasted image 20250526110340.png",
+    "programming/gans.md",
+    "Pasted.md"
   ]
 }

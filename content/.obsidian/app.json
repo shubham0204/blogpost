@@ -1,3 +1,5 @@
 {
-  "attachmentFolderPath": "programming/images"
+  "attachmentFolderPath": "programming/images",
+  "livePreview": true,
+  "readableLineLength": false
 }
