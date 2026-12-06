@@ -33,6 +33,6 @@ Hi, I'm Shubham Panchal! I work with ML systems, Android apps and exploring back
 	- [Projects](/meta/projects)
 
 ## Reach out
-- [LinkedIn](https://www.linkedin.com/in/shubham-panchal-82ba92160/)
+- [LinkedIn](https://www.linkedin.com/in/shubham0204/)
 - [Reddit](https://www.reddit.com/user/shubham0204_dev/)
 - Email: [panchalshubhamdev@gmail.com](mailto:panchalshubhamdev@gmail.com)
